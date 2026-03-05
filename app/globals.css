@@ -1,8 +1,12 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Calm, Rooted Aesthetic Colors */
+  --background: #FAF9F6;  /* Warm off-white */
+  --foreground: #3E3E3E;  /* Soft black */
+  --accent: #8B7355;      /* Muted brown */
+  --card-bg: #FFFFFF;     /* Pure white */
+  --border: #E5E1DA;      /* Warm gray */
 }
 
 @theme inline {
@@ -12,15 +16,15 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica', sans-serif;
+}
+
+/* Remove default dark mode support - staying calm and rooted */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
